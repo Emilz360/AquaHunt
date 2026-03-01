@@ -1,0 +1,17 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Object4","order":10,"path":"objects/Object4/Object4.yy",},
+    {"name":"ObjectController","order":14,"path":"objects/ObjectController/ObjectController.yy",},
+    {"name":"oBLOCK","order":8,"path":"objects/oBLOCK/oBLOCK.yy",},
+    {"name":"Ocoin","order":16,"path":"objects/Ocoin/Ocoin.yy",},
+    {"name":"Ofish","order":4,"path":"objects/Ofish/Ofish.yy",},
+    {"name":"Osolid","order":6,"path":"objects/Osolid/Osolid.yy",},
+    {"name":"SBLOCK","order":7,"path":"sprites/SBLOCK/SBLOCK.yy",},
+    {"name":"Scoins","order":15,"path":"sprites/Scoins/Scoins.yy",},
+    {"name":"Sfish","order":3,"path":"sprites/Sfish/Sfish.yy",},
+    {"name":"Sprite4","order":9,"path":"sprites/Sprite4/Sprite4.yy",},
+    {"name":"Sprite5","order":11,"path":"sprites/Sprite5/Sprite5.yy",},
+    {"name":"sSolid","order":5,"path":"sprites/sSolid/sSolid.yy",},
+  ],
+}
